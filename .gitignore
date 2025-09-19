@@ -1,2 +1,18 @@
-env
-wandb
+# Ignore virtual environment
+.venv/
+venv/
+ENV/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore environment variables
+.env
+
+# Ignore wandb logs
+wandb/
+
+# (Optional) ignore Jupyter checkpoints
+.ipynb_checkpoints/
